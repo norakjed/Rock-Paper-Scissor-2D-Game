@@ -1,0 +1,38 @@
+# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Unity meta files
+*.pidb
+*.booproj
+*.unityproj
+*.suo
+*.sln
+*.user
+*.userprefs
+*.csproj
+*.vspscc
+*.vssscc
+*.tmp
+*.bak
+
+# Asset store specific files
+AssetStoreTools/
+
+# Packages cache
+Library/PackageCache/
+
+# Visual Studio / Rider files
+.vs/
+.idea/
+*.resharper
+*.userprefs
+
+# OS generated files
+.DS_Store
+Thumbs.db
